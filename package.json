@@ -1,0 +1,11 @@
+{
+  "name": "greenlead-book-of-the-day",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "book-of-the-day": "node --env-file=.env scripts/run-local.js"
+  }
+}
